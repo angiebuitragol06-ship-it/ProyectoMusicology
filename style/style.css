@@ -63,3 +63,47 @@ header {
     cursor: pointer;
 }
 
+.dance-tour {
+    background-color: #ff6309;
+    color: #ffffff;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.dance-tour h2 {
+    font-size: 64px;
+}
+
+.dance-intro {
+    max-width: 600px;
+    margin: 0 auto;
+    font-size: 22px;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 50px;
+}
+
+.card {
+    width: 300px;
+}
+
+.card img {
+    width: 100%;
+    display: block;
+}
+
+.card-info {
+    background-color: #303030;
+    padding: 20px;
+    text-align: center;
+}
+
+.card-info h3 {
+    font-size: 32px;
+    font-weight: 500;
+}
+
